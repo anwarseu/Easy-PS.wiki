@@ -1,4 +1,4 @@
-# Easy -> (1-5)
+# 1. Two Sum
 
 ![Two Sum](https://github.com/anwarseu/ProblemSolving/assets/16984558/715f5b2e-054c-46ac-bffa-a40dd2726f42)
 

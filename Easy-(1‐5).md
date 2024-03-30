@@ -20,3 +20,19 @@ fun twoSum(nums: IntArray, target: Int): IntArray {
     throw IllegalArgumentException("No two sum solution")
 }
 ```
+# 242. Valid Anagram
+![Valid Anagram](https://github.com/anwarseu/ProblemSolving/assets/16984558/c071901a-007a-4778-aca4-9f7398079c80)
+/**
+ * 242. Valid Anagram
+ */
+```kotlin
+fun isAnagram(s: String, t: String): Boolean {
+    // If lengths are not equal, they can't be anagrams
+    if (s.length != t.length) return false
+
+    val charArrayS = s.lowercase().toCharArray().sortedArray()
+    val charArrayT = t.lowercase().toCharArray().sortedArray()
+
+    return charArrayS.contentEquals(charArrayT)
+}
+```

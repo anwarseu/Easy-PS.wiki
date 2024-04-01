@@ -21,3 +21,18 @@ for (let j = 0; j < n; j++)
 }
 // arr[0], arr[1], arr[2], ... , arr[n] 
 ```
+
+Now we iterate over this code **m** number of times:
+
+```java
+for (let i = 0; i < m; i++) 
+  for (let j = 0; j < n; j++) {
+    console.log(arr[i][j]);
+  }
+}
+// arr[0][0], arr[0][1], ... arr[0][n],
+// arr[1][0], arr[1][1], ... arr[1][n],
+// .
+// .
+// arr[m][0], arr[m][1], ... arr[m][n] 
+```

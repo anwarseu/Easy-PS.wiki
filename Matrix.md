@@ -11,3 +11,5 @@ A matrix can represent different sorts of data based on different scenarios and 
 
 ### Row-wise Traversal
 In row-wise traversal, we traverse through the matrix starting from the first row, moving left to right, all the way to the last row. It is a common way to travel a matrix.
+
+![m_2](https://github.com/anwarseu/ProblemSolving/assets/16984558/fdc50749-4628-46b1-8758-4dca50d0e711)

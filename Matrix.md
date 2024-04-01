@@ -8,5 +8,6 @@ A matrix can represent different sorts of data based on different scenarios and 
 * Column-wise Traversal
 * Breadth First Search Traversal
 * Depth First Seach Traversal
-* Row-wise Traversal
+
+### Row-wise Traversal
 In row-wise traversal, we traverse through the matrix starting from the first row, moving left to right, all the way to the last row. It is a common way to travel a matrix.

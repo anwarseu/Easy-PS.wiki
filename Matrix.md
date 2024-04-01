@@ -13,3 +13,11 @@ A matrix can represent different sorts of data based on different scenarios and 
 In row-wise traversal, we traverse through the matrix starting from the first row, moving left to right, all the way to the last row. It is a common way to travel a matrix.
 
 ![m_2](https://github.com/anwarseu/ProblemSolving/assets/16984558/fdc50749-4628-46b1-8758-4dca50d0e711)
+
+For row-wise traversal of an **mxn** matrix, all we need to do is to traverse **m rows**, each containing n elements. In the following code we iterate over an array of **n elements**:
+```java
+for (let j = 0; j < n; j++) 
+  console.log(arr[j]);
+}
+// arr[0], arr[1], arr[2], ... , arr[n] 
+```

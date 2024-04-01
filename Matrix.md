@@ -21,9 +21,7 @@ for (let j = 0; j < n; j++)
 }
 // arr[0], arr[1], arr[2], ... , arr[n] 
 ```
-
 Now we iterate over this code **m** number of times:
-
 ```kotlin
 for (let i = 0; i < m; i++) 
   for (let j = 0; j < n; j++) {
@@ -46,7 +44,6 @@ In column-wise traversal, we iterate over the matrix starting from the first col
 
 Before we iterate an mxn matrix, let's observe the values of first and second index of a single column:
 ![m_5](https://github.com/anwarseu/ProblemSolving/assets/16984558/0e73bcea-cdad-4a0a-8740-22b40aa7592c)
-
 We can traverse the above column using the following code:
 ```kotlin
 for (let j = 0; j < m; j++) 
@@ -94,7 +91,6 @@ fun generateEdges(x, y)
 } 
 ```
 We can now perform level-order traversal on the matrix:
-
 ```java
 fun matrixTraversal(matrix, m, n) 
   val queue = [];
@@ -209,7 +205,6 @@ function matrixTraversal(matrix, m, n) {
   }
 } 
 ```
-
 The code is similar to Level Order Traversal the only difference being the use stack instead of a queue.
 These were some of the ways you can traverse a matrix. I highly encourage you to check out some of their use cases as the author really stopped caring at this point. To make up for his carelessness, he added a bonus traversal method at the end.
 

@@ -37,3 +37,24 @@ fun isAnagram(s: String, t: String): Boolean {
     return charArrayS.contentEquals(charArrayT)
 }
 ```
+# 53. Maximum Subarray
+<img width="839" alt="53  Maximum Subarray" src="https://github.com/anwarseu/ProblemSolving/assets/16984558/8ece06b7-6def-43c8-8c29-2b4670f27f50">
+```kotlin
+/**
+ * 53. Maximum Subarray
+ */
+fun maxSubArray(nums: IntArray): Int {
+    if (nums.isEmpty()) return 0
+
+    var maxEndingHere = nums[0]
+    var maxSoFar = nums[0]
+
+    for (i in 1..<nums.size) {
+        maxEndingHere = maxOf(nums[i], maxEndingHere + nums[i])
+        maxSoFar = maxOf(maxSoFar, maxEndingHere)
+    }
+
+    return maxSoFar
+}
+```
+

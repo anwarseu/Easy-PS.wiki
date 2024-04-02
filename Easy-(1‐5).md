@@ -80,4 +80,74 @@ fun twoSumII(nums: IntArray, target: Int): IntArray {
     throw IllegalArgumentException("No two sum solution")
 }
 ```
-![]()
+# 198. House Robber
+![198. House Robber](https://github.com/anwarseu/ProblemSolving/assets/16984558/9a902a63-9dc2-4c3a-9101-36c4d448fcf0)
+
+```kotlin 
+/**
+ * 198. House Robber
+ */
+fun robberHouse(nums: IntArray): Int {
+    if (nums.isEmpty()) return 0
+    if (nums.size == 1) return nums[0]
+
+    val dp = IntArray(nums.size)
+    dp[0] = nums[0]
+    dp[1] = maxOf(nums[0], nums[1])
+
+    for (i in 2..<nums.size) {
+        // At each house, decide whether to rob it or not
+        // If we rob the current house, the maximum amount will be the current house's value plus the amount robbed from two houses before
+        // If we don't rob the current house, the maximum amount will be the maximum amount robbed from the previous house
+        dp[i] = maxOf(dp[i - 1], dp[i - 2] + nums[i])
+    }
+
+    return dp[nums.size - 1]
+}
+```
+# All Five Solution Test Case in Main Method
+```kotlin
+fun main() {
+    //Two Sum
+    val nums1 = intArrayOf(2, 7, 11, 15)
+    val target = 9
+    val result = twoSum(nums1, target)
+    println("Indices of the two numbers that add up to $target: ${result.joinToString()}")
+    //Output: Indices of the two numbers that add up to 9: 0, 1
+    
+    
+    //Valid Anagram
+    val s1 = "anagram"
+    val t1 = "nagaram"
+    println("Are '$s1' and '$t1' valid anagrams? ${isAnagram(s1, t1)}")
+    //Output: Are 'anagram' and 'nagaram' valid anagrams? true
+    
+
+    val s2 = "rat"
+    val t2 = "car"
+    println("Are '$s2' and '$t2' valid anagrams? ${isAnagram(s2, t2)}")
+    //Output: Are 'rat' and 'car' valid anagrams? false
+
+    
+    //Maximum Subarray
+    val nums2 = intArrayOf(-2, 1, -3, 4, -1, 2, 1, -5, 4)
+    val maxSum = maxSubArray(nums2)
+    println("Maximum sum of contiguous subarray: $maxSum")
+    //Output: Maximum sum of contiguous subarray: 6
+    
+
+    //Two Sum - Input array is sorted
+    val nums3 = intArrayOf(2, 7, 11, 15)
+    val target1 = 9
+    val result1 = twoSumII(nums3, target1)
+    println("Indices of the two numbers that add up to $target1: ${result1.joinToString()}")
+    //Output: Indices of the two numbers that add up to 9: 1, 2
+    
+
+    //House Robber
+    val nums = intArrayOf(2, 7, 9, 3, 1)
+    val maxAmount = robberHouse(nums)
+    println("Maximum amount that can be robbed: $maxAmount")
+    //Output: Maximum amount that can be robbed: 12
+}
+```

@@ -105,7 +105,7 @@ fun robberHouse(nums: IntArray): Int {
     return dp[nums.size - 1]
 }
 ```
-# All Five Solution Test Case in Main Method
+# All Five Solution's Test Case in Main Method
 ```kotlin
 fun main() {
     //Two Sum

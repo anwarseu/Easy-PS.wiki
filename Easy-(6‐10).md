@@ -124,7 +124,7 @@ fun reverseList(head: ListNode?): ListNode? {
     return prev
 }
 ```
-# All Five Solution's Test Case in Main Method
+# All Five Solution's Test Case
 ```kotlin
 fun main() {
     //Merge two sorted list

@@ -38,7 +38,9 @@ fun isAnagram(s: String, t: String): Boolean {
 }
 ```
 # 53. Maximum Subarray
-<img width="839" alt="53  Maximum Subarray" src="https://github.com/anwarseu/ProblemSolving/assets/16984558/8ece06b7-6def-43c8-8c29-2b4670f27f50">
+
+![53  Maximum Subarray](https://github.com/anwarseu/ProblemSolving/assets/16984558/3cda92dd-2f5c-4c9a-980d-40e0e2f092d2)
+
 ```kotlin
 /**
  * 53. Maximum Subarray

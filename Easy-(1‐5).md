@@ -1,6 +1,5 @@
 # 1. Two Sum
-
-![Two Sum](https://github.com/anwarseu/ProblemSolving/assets/16984558/715f5b2e-054c-46ac-bffa-a40dd2726f42)
+![Two Sum](https://github.com/anwarseu/ProblemSolving/assets/16984558/aff6b300-b631-4381-9441-8e86d240a812)
 
 ```kotlin
 /**
@@ -21,7 +20,7 @@ fun twoSum(nums: IntArray, target: Int): IntArray {
 }
 ```
 # 242. Valid Anagram
-![Valid Anagram](https://github.com/anwarseu/ProblemSolving/assets/16984558/c071901a-007a-4778-aca4-9f7398079c80)
+![Valid Anagram](https://github.com/anwarseu/ProblemSolving/assets/16984558/e9dca2f9-7cff-4f99-ae88-db9ec785a615)
 
 ```kotlin
 /**

@@ -58,4 +58,26 @@ fun maxSubArray(nums: IntArray): Int {
     return maxSoFar
 }
 ```
+# 167. Two Sum II - Input array is sorted
+![167. Two Sum II](https://github.com/anwarseu/ProblemSolving/assets/16984558/00310ef4-ca05-4f82-b207-b16bb9e0d46a)
+```kotlin
+/**
+ * 167. Two Sum II - Input array is sorted
+ */
+fun twoSumII(nums: IntArray, target: Int): IntArray {
+    var left = 0
+    var right = nums.size - 1
 
+    while (left < right) {
+        val sum = nums[left] + nums[right]
+        when {
+            sum == target -> return intArrayOf(left + 1, right + 1) // Indices are 1-based
+            sum < target -> left++
+            else -> right--
+        }
+    }
+
+    throw IllegalArgumentException("No two sum solution")
+}
+```
+![]()

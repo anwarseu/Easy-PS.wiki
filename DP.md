@@ -91,7 +91,9 @@
 <img width="1210" alt="6" src="https://github.com/anwarseu/ProblemSolving/assets/16984558/101d9d32-d4b6-4803-9ef6-2a1cc5b37ab1">
 <img width="1253" alt="7" src="https://github.com/anwarseu/ProblemSolving/assets/16984558/e1090fa5-1c75-4a71-b906-5dc275267252">
 <img width="1132" alt="8" src="https://github.com/anwarseu/ProblemSolving/assets/16984558/ee8f5c2c-21e2-4cb1-ae77-223e7e2df75e">
+
 ```kotlin
+
 /**
  * 322. Coin Change | Dynamic Problem
  */
@@ -121,4 +123,5 @@ fun main() {
     val amount = 5
     println("Number of combinations: ${coinChange(coins, amount)}")
 }
+
 ```

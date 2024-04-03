@@ -1,5 +1,5 @@
 # 1. Two Sum
-![Two Sum](https://github.com/anwarseu/ProblemSolving/assets/16984558/aff6b300-b631-4381-9441-8e86d240a812)
+[Two Sum](https://leetcode.com/problems/two-sum/description/)
 
 ```kotlin
 /**
@@ -20,7 +20,7 @@ fun twoSum(nums: IntArray, target: Int): IntArray {
 }
 ```
 # 242. Valid Anagram
-![Valid Anagram](https://github.com/anwarseu/ProblemSolving/assets/16984558/e9dca2f9-7cff-4f99-ae88-db9ec785a615)
+[242. Valid Anagram](https://leetcode.com/problems/valid-anagram/description/)
 
 ```kotlin
 /**
@@ -37,8 +37,7 @@ fun isAnagram(s: String, t: String): Boolean {
 }
 ```
 # 53. Maximum Subarray
-
-![53  Maximum Subarray](https://github.com/anwarseu/ProblemSolving/assets/16984558/3cda92dd-2f5c-4c9a-980d-40e0e2f092d2)
+[53  Maximum Subarray](https://leetcode.com/problems/maximum-subarray/description/)
 
 ```kotlin
 /**
@@ -59,7 +58,7 @@ fun maxSubArray(nums: IntArray): Int {
 }
 ```
 # 167. Two Sum II - Input array is sorted
-![167. Two Sum II](https://github.com/anwarseu/ProblemSolving/assets/16984558/00310ef4-ca05-4f82-b207-b16bb9e0d46a)
+[167. Two Sum II - Input array is sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/description/)
 ```kotlin
 /**
  * 167. Two Sum II - Input array is sorted
@@ -81,7 +80,7 @@ fun twoSumII(nums: IntArray, target: Int): IntArray {
 }
 ```
 # 198. House Robber
-![198. House Robber](https://github.com/anwarseu/ProblemSolving/assets/16984558/9a902a63-9dc2-4c3a-9101-36c4d448fcf0)
+[198. House Robber](https://leetcode.com/problems/house-robber/description/)
 
 ```kotlin 
 /**

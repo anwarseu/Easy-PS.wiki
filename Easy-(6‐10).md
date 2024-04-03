@@ -1,5 +1,5 @@
 # 21. Merge Two Sorted Lists
-![21. Merge Two Sorted Lists](https://github.com/anwarseu/ProblemSolving/assets/16984558/00793529-c0f0-4c0e-b71c-6ba704c2bc03)
+[21. Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/description/)
 ```kotlin
 /**
  * 21. Merge Two Sorted Lists
@@ -28,7 +28,7 @@ fun mergeTwoLists(l1: ListNode?, l2: ListNode?): ListNode? {
 }
 ```
 # 121. Best Time to Buy and Sell Stock
-![121. Best Time to Buy and Sell Stock](https://github.com/anwarseu/ProblemSolving/assets/16984558/0145a676-32ee-410e-b721-65e491f70316)
+[121. Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/description/)
 ```kotlin
 /**
  * 121. Best Time to Buy and Sell Stock
@@ -51,7 +51,7 @@ fun maxProfit(prices: IntArray): Int {
 }
 ```
 # 88. Merge Sorted Array
-![88. Merge Sorted Array](https://github.com/anwarseu/ProblemSolving/assets/16984558/627f37c6-52c8-4056-9570-0cceedb2860d)
+[88. Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/description/)
 ```kotlin
 /**
  * 88. Merge Sorted Array
@@ -84,7 +84,7 @@ fun mergeSortedArrays(nums1: IntArray, nums2: IntArray): IntArray {
 }
 ```
 # 70. Climbing Stairs
-![70. Climbing Stairs](https://github.com/anwarseu/ProblemSolving/assets/16984558/6b9e2922-3be2-406e-8f99-033566edba4f)
+[70. Climbing Stairs](https://leetcode.com/problems/climbing-stairs/description/)
 ```kotlin
 /**
  * 70. Climbing Stairs
@@ -104,11 +104,11 @@ fun climbStairs(n: Int): Int {
     return dp[n]
 }
 ```
-# 206. Reverse Linkedlist
-![206. Reverse Linkedlist](https://github.com/anwarseu/ProblemSolving/assets/16984558/a18dde41-7142-4ca8-b882-b862f110e64e)
+# 206. Reverse Linked List
+[206. Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/description/)
 ```kotlin
 /**
- * 206. Reverse Linkedlist
+ * 206. Reverse Linked List
  */
 fun reverseList(head: ListNode?): ListNode? {
     var prev: ListNode? = null
